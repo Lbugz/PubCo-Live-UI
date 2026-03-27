@@ -4,6 +4,7 @@ import { Sidebar } from './components/layout/Sidebar';
 import { Header } from './components/layout/Header';
 import { PlaylistsView } from './components/playlists/PlaylistsView';
 import { TracksView } from './components/tracks/TracksView';
+import { AutomationView } from './components/automation/AutomationView';
 export function App() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
   return <Router>
@@ -15,6 +16,7 @@ export function App() {
             <Routes>
               <Route path="/" element={<TracksView />} />
               <Route path="/playlists" element={<PlaylistsView />} />
+              <Route path="/automation" element={<AutomationView />} />
             </Routes>
           </main>
         </div>
