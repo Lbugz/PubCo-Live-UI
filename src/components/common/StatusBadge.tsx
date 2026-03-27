@@ -21,6 +21,18 @@ export function StatusBadge({
         return 'bg-secondary/10 text-secondary border-secondary/20';
       case 'high 8':
         return 'bg-success/10 text-success border-success/20';
+      case 'completed':
+        return 'bg-success/10 text-success border-success/20';
+      case 'running':
+        return 'bg-primary/10 text-primary border-primary/20';
+      case 'pending':
+        return 'bg-white/5 text-textSecondary border-white/10';
+      case 'critical':
+        return 'bg-error/10 text-error border-error/20';
+      case 'high':
+        return 'bg-warning/10 text-warning border-warning/20';
+      case 'medium':
+        return 'bg-secondary/10 text-secondary border-secondary/20';
       default:
         return 'bg-white/5 text-textSecondary border-white/10';
     }

@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-import { Menu, BellIcon, CheckCircleIcon, Music, ListMusic } from 'lucide-react';
+import { Menu, BellIcon, CheckCircleIcon, Music, ListMusic, Workflow } from 'lucide-react';
 interface HeaderProps {
   onMenuClick: () => void;
 }
@@ -14,6 +14,13 @@ export function Header({
         title: 'Playlists',
         subtitle: 'Manage and track your Spotify playlists',
         icon: <ListMusic className="h-8 w-8 text-secondary" />
+      };
+    }
+    if (location.pathname === '/automation') {
+      return {
+        title: 'Automation',
+        subtitle: 'Weekly pipeline health and last run audit report',
+        icon: <Workflow className="h-8 w-8 text-secondary" />
       };
     }
     if (location.pathname === '/') {

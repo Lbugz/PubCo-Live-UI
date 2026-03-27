@@ -1,6 +1,6 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { Music, ListMusic, Users, BarChart2, Settings, X } from 'lucide-react';
+import { Music, ListMusic, Users, BarChart2, Settings, X, Workflow } from 'lucide-react';
 interface SidebarProps {
   isOpen: boolean;
   onClose: () => void;
@@ -37,6 +37,12 @@ export function Sidebar({
             }) => `flex items-center px-4 py-3 text-sm font-medium rounded-xl transition-all duration-200 ${isActive ? 'bg-gradient-to-r from-primary to-secondary text-white shadow-lg shadow-primary/30' : 'text-textSecondary hover:text-textPrimary hover:bg-white/10'}`}>
                 <Music className="mr-3 h-5 w-5" />
                 Tracks View
+              </NavLink>
+              <NavLink to="/automation" onClick={() => window.innerWidth < 768 && onClose()} className={({
+              isActive
+            }) => `flex items-center px-4 py-3 text-sm font-medium rounded-xl transition-all duration-200 ${isActive ? 'bg-gradient-to-r from-primary to-secondary text-white shadow-lg shadow-primary/30' : 'text-textSecondary hover:text-textPrimary hover:bg-white/10'}`}>
+                <Workflow className="mr-3 h-5 w-5" />
+                Automation
               </NavLink>
             </div>
           </div>
